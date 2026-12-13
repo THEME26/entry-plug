@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">ENTRY PLUG</string>
+
+    <string name="brand_magi">MAGI SYSTEM</string>
+    <string name="brand_entry">ENTRY PLUG</string>
+    <string name="label_unit_id">UNIT ID</string>
+    <string name="status_online">オンライン · 受信サービス稼働中</string>
+
+    <string name="label_transmit">ファイル送信</string>
+    <string name="state_payload_ready">送信準備完了</string>
+    <string name="action_select_payload">ファイルを選択</string>
+    <string name="action_swap">変更</string>
+
+    <string name="dir_uplink">送信中</string>
+    <string name="dir_downlink">受信中</string>
+
+    <string name="state_scanning">スキャン中</string>
+    <string name="state_standby">待機</string>
+    <string name="fmt_units">· %1$d 台</string>
+    <string name="action_stop">停止</string>
+    <string name="action_scan">スキャン</string>
+
+    <string name="label_detected_units">検出ユニット</string>
+    <string name="state_scanning_placeholder">// ユニットを探索中</string>
+    <string name="state_no_signal">// 信号なし</string>
+    <string name="hint_network">同じ WiFi に接続し、本アプリを開いてください</string>
+
+    <string name="action_send">送信</string>
+    <string name="state_busy">通信中</string>
+    <string name="state_select_file">ファイルを選択</string>
+
+    <string name="label_receive_node">保存先</string>
+    <string name="action_expand">展開</string>
+    <string name="action_collapse">折りたたむ</string>
+    <string name="action_change_dir">フォルダを選択</string>
+    <string name="action_reset">既定に戻す</string>
+    <string name="footer_system">MAGI SYSTEM · ENTRY PLUG</string>
+
+    <string name="default_dir_label">選択したフォルダ</string>
+    <string name="toast_pick_file_first">先にファイルを選択してください</string>
+    <string name="toast_reset_done">既定のフォルダに戻しました</string>
+    <string name="toast_receive_dir">保存先：%1$s</string>
+    <string name="toast_file_received">受信：%1$s（%2$s）</string>
+
+    <string name="notif_channel_name">ファイル転送</string>
+    <string name="notif_channel_desc">LAN 転送ステータス</string>
+    <string name="notif_starting">受信サービスを起動中…</string>
+    <string name="notif_waiting">ファイルを待機中…（同一 WiFi）</string>
+    <string name="notif_start_failed">受信サービスの起動に失敗：%1$s</string>
+    <string name="notif_sending">送信中：%1$s</string>
+    <string name="notif_receiving">受信中：%1$s</string>
+
+    <string name="msg_discovery_failed">検出の開始に失敗（コード %1$d）</string>
+    <string name="msg_register_failed">サービス登録に失敗（コード %1$d）</string>
+    <string name="msg_busy">転送中です。しばらくお待ちください</string>
+    <string name="msg_sent">%1$s を送信しました</string>
+    <string name="msg_send_failed">送信失敗：%1$s</string>
+    <string name="msg_receive_failed">受信失敗：%1$s</string>
+    <string name="peer_remote">リモート端末</string>
+    <string name="label_log">ログ</string>
+</resources>

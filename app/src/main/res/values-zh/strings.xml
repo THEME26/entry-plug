@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">ENTRY PLUG</string>
+
+    <string name="brand_magi">MAGI SYSTEM</string>
+    <string name="brand_entry">ENTRY PLUG</string>
+    <string name="label_unit_id">UNIT ID</string>
+    <string name="status_online">在线 · 接收服务已启动</string>
+
+    <string name="label_transmit">发送文件</string>
+    <string name="state_payload_ready">待发送</string>
+    <string name="action_select_payload">选择文件</string>
+    <string name="action_swap">更换</string>
+
+    <string name="dir_uplink">发送中</string>
+    <string name="dir_downlink">接收中</string>
+
+    <string name="state_scanning">扫描中</string>
+    <string name="state_standby">待机</string>
+    <string name="fmt_units">· %1$d 台</string>
+    <string name="action_stop">停止</string>
+    <string name="action_scan">扫描</string>
+
+    <string name="label_detected_units">已发现设备</string>
+    <string name="state_scanning_placeholder">// 正在搜索设备</string>
+    <string name="state_no_signal">// 无信号</string>
+    <string name="hint_network">两台设备需连接同一 WiFi，并都已打开本应用</string>
+
+    <string name="action_send">发送</string>
+    <string name="state_busy">传输中</string>
+    <string name="state_select_file">选择文件</string>
+
+    <string name="label_receive_node">接收位置</string>
+    <string name="action_expand">展开</string>
+    <string name="action_collapse">收起</string>
+    <string name="action_change_dir">选择目录</string>
+    <string name="action_reset">恢复默认</string>
+    <string name="footer_system">MAGI SYSTEM · ENTRY PLUG</string>
+
+    <string name="default_dir_label">选定目录</string>
+    <string name="toast_pick_file_first">请先选择文件</string>
+    <string name="toast_reset_done">已恢复默认目录</string>
+    <string name="toast_receive_dir">接收目录：%1$s</string>
+    <string name="toast_file_received">收到文件：%1$s（%2$s）</string>
+
+    <string name="notif_channel_name">文件传输</string>
+    <string name="notif_channel_desc">局域网文件传输状态</string>
+    <string name="notif_starting">正在启动接收服务…</string>
+    <string name="notif_waiting">等待接收文件…（同一 WiFi）</string>
+    <string name="notif_start_failed">接收服务启动失败：%1$s</string>
+    <string name="notif_sending">发送中：%1$s</string>
+    <string name="notif_receiving">接收中：%1$s</string>
+
+    <string name="msg_discovery_failed">启动发现失败（错误码 %1$d）</string>
+    <string name="msg_register_failed">注册发现服务失败（错误码 %1$d）</string>
+    <string name="msg_busy">已有传输任务进行中，请稍候</string>
+    <string name="msg_sent">已发送 %1$s</string>
+    <string name="msg_send_failed">发送失败：%1$s</string>
+    <string name="msg_receive_failed">接收失败：%1$s</string>
+    <string name="peer_remote">远端设备</string>
+    <string name="label_log">运行日志</string>
+</resources>

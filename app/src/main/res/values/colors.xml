@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- EVA 设计令牌：纯黑底 + 橙/绿/紫三语义色 -->
+    <color name="bg_0">#FF050507</color>
+    <color name="bg_1">#FF0B0B0D</color>
+    <color name="line">#FF26262C</color>
+    <color name="accent_orange">#FFFF8A00</color>
+    <color name="accent_green">#FF7CFF6B</color>
+    <color name="accent_purple">#FF9B6BD6</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

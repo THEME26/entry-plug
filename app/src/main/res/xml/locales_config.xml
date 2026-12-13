@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13+ 可在「设置 → 应用 → ENTRY PLUG → 语言」中单独切换；
+     更早版本自动跟随系统语言。 -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="zh" />
+    <locale android:name="ja" />
+</locale-config>

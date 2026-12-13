@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 深色基座：避免启动白闪；状态栏/导航栏融入纯黑底 -->
+    <style name="Theme.WiFiFileTransfer" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg_0</item>
+        <item name="android:colorBackground">@color/bg_0</item>
+        <item name="android:statusBarColor">@color/bg_0</item>
+        <item name="android:navigationBarColor">@color/bg_0</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+    </style>
+</resources>

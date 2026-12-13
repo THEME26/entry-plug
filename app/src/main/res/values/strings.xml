@@ -1,0 +1,62 @@
+<resources>
+    <!-- 品牌名不翻译 -->
+    <string name="app_name">ENTRY PLUG</string>
+
+    <string name="brand_magi">MAGI SYSTEM</string>
+    <string name="brand_entry">ENTRY PLUG</string>
+    <string name="label_unit_id">UNIT ID</string>
+    <string name="status_online">ONLINE · RECEIVE ACTIVE</string>
+
+    <string name="label_transmit">TRANSMIT</string>
+    <string name="state_payload_ready">PAYLOAD READY</string>
+    <string name="action_select_payload">SELECT PAYLOAD</string>
+    <string name="action_swap">SWAP</string>
+
+    <string name="dir_uplink">UPLINK · SENDING</string>
+    <string name="dir_downlink">DOWNLINK · RECEIVING</string>
+
+    <string name="state_scanning">SCANNING</string>
+    <string name="state_standby">STANDBY</string>
+    <string name="fmt_units">· %1$d UNITS</string>
+    <string name="action_stop">STOP</string>
+    <string name="action_scan">SCAN</string>
+
+    <string name="label_detected_units">DETECTED UNITS</string>
+    <string name="state_scanning_placeholder">// SCANNING FOR UNITS</string>
+    <string name="state_no_signal">// NO SIGNAL</string>
+    <string name="hint_network">Same WiFi required on both devices</string>
+
+    <string name="action_send">SEND</string>
+    <string name="state_busy">BUSY</string>
+    <string name="state_select_file">SELECT FILE</string>
+
+    <string name="label_receive_node">RECEIVE NODE</string>
+    <string name="action_expand">EXPAND</string>
+    <string name="action_collapse">COLLAPSE</string>
+    <string name="action_change_dir">CHANGE DIR</string>
+    <string name="action_reset">RESET</string>
+    <string name="footer_system">MAGI SYSTEM · ENTRY PLUG</string>
+
+    <string name="default_dir_label">Selected folder</string>
+    <string name="toast_pick_file_first">Select a file first</string>
+    <string name="toast_reset_done">Reset to default folder</string>
+    <string name="toast_receive_dir">Receive folder: %1$s</string>
+    <string name="toast_file_received">Received: %1$s (%2$s)</string>
+
+    <string name="notif_channel_name">File transfer</string>
+    <string name="notif_channel_desc">LAN transfer status</string>
+    <string name="notif_starting">Starting receive service…</string>
+    <string name="notif_waiting">Waiting for files… (same WiFi)</string>
+    <string name="notif_start_failed">Receive service failed: %1$s</string>
+    <string name="notif_sending">Sending: %1$s</string>
+    <string name="notif_receiving">Receiving: %1$s</string>
+
+    <string name="msg_discovery_failed">Discovery failed (code %1$d)</string>
+    <string name="msg_register_failed">Service registration failed (code %1$d)</string>
+    <string name="msg_busy">A transfer is already running</string>
+    <string name="msg_sent">Sent %1$s</string>
+    <string name="msg_send_failed">Send failed: %1$s</string>
+    <string name="msg_receive_failed">Receive failed: %1$s</string>
+    <string name="peer_remote">REMOTE</string>
+    <string name="label_log">LOG</string>
+</resources>
