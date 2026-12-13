@@ -79,6 +79,8 @@ SHA-256: 5C:AA:CB:9A:7C:E8:FF:27:50:51:5B:45:39:A7:56:68:40:8A:3A:44:0B:32:BB:FC
 apksigner verify --print-certs app-release.apk | grep "SHA-256 digest"
 ```
 
+APK 同时带 v2 与 v3 签名。`apksigner verify` 默认按 manifest 的 `minSdk 29` 只校验 v3，会显示 `v2 scheme: false`——这是校验范围，不是缺签名；想看 v2 通过就加 `--min-sdk-version 24`。
+
 实际验证记录（本工程内执行）：
 - `./gradlew assembleDebug` → BUILD SUCCESSFUL
 - `./gradlew lintDebug` → BUILD SUCCESSFUL（仅常规警告，无 error）
