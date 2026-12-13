@@ -28,7 +28,8 @@
 
 - 默认**跟随系统语言**
 - Android 13+ 额外支持**按应用设置语言**（`android:localeConfig`，声明于 `res/xml/locales_config.xml`），在系统设置里改完立即生效
-- 中文字形由系统 Noto Sans CJK 提供；`CockpitUI.kt` 里的 `hasCjk()` 会检测文本是否含中日文，命中就切到系统无衬线字体，避免 Chakra Petch 缺字形出现豆腐块
+- 中文字形随包内置（Noto Sans SC Medium 子集，覆盖 GB2312 与假名）；`CockpitUI.kt` 的 `hasCjk()` 检测到中日文时切到该字体族，避免 Chakra Petch 缺字形出现豆腐块
+- 三个字体族（Chakra Petch / Share Tech Mono / Noto Sans SC）均自带 Normal/Medium/Bold 三档字重，不引用系统字体，避免部分 ROM 回退成衬线体
 
 ## 快速使用
 
