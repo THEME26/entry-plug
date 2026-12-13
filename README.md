@@ -3,7 +3,7 @@
 两台 Android 设备连接**同一个 WiFi** 时，无需互联网、无需服务器，直接发现彼此并互传文件。
 应用名 **ENTRY PLUG**，界面为 TV 版《新世纪福音战士》Entry Plug / MAGI 的视觉语言。
 
-安装包见 [Releases](https://github.com/THEME26/entry-plug/releases)（debug 签名，直接安装即可；minSdk 29 / Android 10+）。
+安装包见 [Releases](https://github.com/THEME26/entry-plug/releases)（release 签名，直接安装即可；minSdk 29 / Android 10+）。
 
 ## 功能
 
@@ -40,18 +40,44 @@
 5. 在设备列表中点击目标设备的「发送」
 6. 接收方通知栏/界面显示进度，完成后到 `Download/WiFiTransfer/` 查看
 
-Debug 安装包：`app/build/outputs/apk/debug/app-debug.apk`
+Release 安装包：`app/build/outputs/apk/release/app-release.apk`
 
 ## 构建
 
 环境：JDK 17+、Android SDK Platform 35、Gradle 8.7（已附带 Wrapper）。
 
 ```bash
-./gradlew assembleDebug
-# 产物：app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleRelease
+# 产物：app/build/outputs/apk/release/app-release.apk
 ```
 
-Windows 下用 `gradlew.bat assembleDebug`，或直接用 Android Studio 打开本目录同步后运行。
+Windows 下用 `gradlew.bat assembleRelease`，或直接用 Android Studio 打开本目录同步后运行。
+
+### 签名
+
+release 签名信息从仓库根目录的 `keystore.properties` 读取，**该文件与 `.jks` 都不入库**（见 `.gitignore`）。文件格式：
+
+```properties
+storeFile=../entry-plug-release.jks
+storePassword=******
+keyAlias=entry-plug
+keyPassword=******
+```
+
+`storeFile` 支持相对路径（相对仓库根目录）或绝对路径。缺这个文件时 `assembleRelease` 仍可编译，但产物未签名、无法直接安装——这样别人 clone 下来也能构建，只是不能发布。
+
+签名证书（自签，RSA 4096，有效期 10000 天）：
+
+```
+Subject: CN=THEME26, OU=ENTRY PLUG, O=THEME26, C=CN
+SHA-256: 5C:AA:CB:9A:7C:E8:FF:27:50:51:5B:45:39:A7:56:68:40:8A:3A:44:0B:32:BB:FC:D8:83:A4:AD:C5:02:9A:E9
+```
+
+核对下载到的 APK 是否出自同一密钥：
+
+```bash
+apksigner verify --print-certs app-release.apk | grep "SHA-256 digest"
+```
 
 实际验证记录（本工程内执行）：
 - `./gradlew assembleDebug` → BUILD SUCCESSFUL

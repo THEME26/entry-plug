@@ -10,6 +10,7 @@
 .externalNativeBuild
 .cxx
 local.properties
+keystore.properties
 
 # 构建产物不入库，安装包走 Releases
 *.apk
